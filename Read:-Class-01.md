@@ -27,7 +27,18 @@
 ### What is a packet?
 * A packet is a snippet of information coming through a connection to be received and translated.
 ### What 3 high-level things does Wireshark accomplish? How could these be used for nefarious purposes? For benevolent purposes?
--
+
+## * Packet Analysis:
+        Benevolent: Helps diagnose network issues, troubleshoot communication problems, and optimize network performance.
+        Nefarious: Can be used for eavesdropping on sensitive data, capturing login credentials, or performing man-in-the-middle attacks.
+
+## *  Protocol Analysis:
+        Benevolent: Facilitates understanding and debugging network protocols, ensuring proper communication between devices.
+        Nefarious: Enables attackers to exploit vulnerabilities in specific protocols, leading to unauthorized access or data manipulation.
+
+## * Traffic Monitoring:
+        Benevolent: Allows administrators to monitor network traffic for security threats, ensuring compliance and identifying unusual patterns.
+        Nefarious: Enables malicious actors to identify patterns, vulnerabilities, or weaknesses in a network, aiding in the planning of cyber attacks.
 Videos
 
     [Understanding the OSI Model](https://www.professormesser.com/network-plus/n10-008/n10-008-video/understanding-the-osi-model-3/)
