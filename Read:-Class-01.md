@@ -12,9 +12,9 @@
 * Physical layer
 
 ### Distinguish which layers are the “hardware layers”, and which layers are the “software layers”. What does that even mean?
--
+* The hardware layers are: `Physical layer` and  `Data link layer`
 ### How can the OSI model be used in troubleshooting?
--
+*
 ## [What Is Wireshark and How Is It Used?](https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it)
 
     Feel free to stop at “How to Use Wireshark”
