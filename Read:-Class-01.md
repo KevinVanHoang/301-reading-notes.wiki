@@ -16,7 +16,7 @@
 * The software layers are: `Application layer`, `Presentation layer`, and `Session layer`.
 
 ### How can the OSI model be used in troubleshooting?
-*
+* By applying the OSI model in troubleshooting, we can quickly identify the source of the problem, and work towards resolving issues more effectively.
 ## [What Is Wireshark and How Is It Used?](https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it)
 
     Feel free to stop at “How to Use Wireshark”
