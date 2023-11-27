@@ -1,9 +1,16 @@
 ## [Layers of OSI Model](https://www.geeksforgeeks.org/layers-of-osi-model/)
 
 ### What does “OSI” stand for?
--
+* OSI stands for Open Systems Interconnection
 ### List the 7 layers of the OSI model and what each one is responsible for.
--
+* Application layer
+* Presentation layer
+* Session layer
+* Transport layer
+* Network layer
+* Data link layer
+* Physical layer
+
 ### Distinguish which layers are the “hardware layers”, and which layers are the “software layers”. What does that even mean?
 -
 ### How can the OSI model be used in troubleshooting?
