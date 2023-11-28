@@ -36,7 +36,7 @@
     Benevolent: Facilitates understanding and debugging network protocols, ensuring proper device communication.
     Nefarious: Enables attackers to exploit vulnerabilities in specific protocols, leading to unauthorized access or data manipulation.
 
-## * Traffic Monitoring
+##Traffic Monitoring
     Benevolent: Allows administrators to monitor network traffic for security threats, ensuring compliance and identifying unusual patterns.
     Nefarious: Enables malicious actors to identify patterns, vulnerabilities, or weaknesses in a network, aiding in the planning of cyber attacks.
 Videos
