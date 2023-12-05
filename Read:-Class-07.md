@@ -22,7 +22,21 @@ Reading
                  backend services.
 
 ## How does NGINX handle tasks that could slow down the web server?
+    
+    Event-Driven Architecture: NGINX uses an event-driven architecture, allowing it to handle a large
+       number of connections concurrently without the need for a separate thread or process per connection.
+Links to an external site.B. Asynchronous Processing:
 
+NGINX utilizes asynchronous processing, enabling it to handle multiple tasks simultaneously without waiting for one task to complete before starting another.
+Links to an external site.C. Efficient Resource Utilization:
+
+NGINX is designed for efficiency, utilizing resources such as CPU and memory judiciously to maximize performance.
+Links to an external site.D. Connection Pooling:
+
+NGINX efficiently manages and reuses connections, reducing the overhead associated with opening and closing connections for each client request.
+Links to an external site.E. Load Balancing:
+
+NGINX's load balancing capabilities distribute incoming requests across multiple servers, preventing overload on a single server and improving overall system performance.
 ## Describe, as if to a non-technical friend how to actually pronounce “NGINX”, and why an org might chooose to use it.
     Engin-ex, engines are often associated with speed so it would help you remember what it can do
 Videos
