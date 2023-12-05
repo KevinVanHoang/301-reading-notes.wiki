@@ -24,18 +24,22 @@ Reading
 ## How does NGINX handle tasks that could slow down the web server?
     
     Event-Driven Architecture: NGINX uses an event-driven architecture, allowing it to handle a large
-       number of connections concurrently without the need for a separate thread or process per connection.
+                               number of connections concurrently without needing a separate thread or 
+                               process per connection.
     Asynchronous Processing: NGINX utilizes asynchronous processing, enabling it to handle multiple tasks
-                             simultaneously without waiting for one task to complete before starting
-                                   another.
+                             simultaneously without waiting for one task to be completed before starting
+                             another.
     Efficient Resource Utilization: NGINX is designed for efficiency, utilizing resources such as CPU and
                                     memory judiciously to maximize performance.
-    Connection Pooling:NGINX efficiently manages and reuses connections, reducing the overhead associated with opening and closing connections for each client request.
-Links to an external site.E. Load Balancing:
+    Connection Pooling: NGINX efficiently manages and reuses connections, reducing the overhead associated
+                        with opening and closing connections for each client request.
+    Load Balancing: NGINX's load balancing capabilities distribute incoming requests across multiple 
+                    servers, preventing overload on a single server and improving overall system 
+                    performance.
 
-NGINX's load balancing capabilities distribute incoming requests across multiple servers, preventing overload on a single server and improving overall system performance.
-## Describe, as if to a non-technical friend how to actually pronounce “NGINX”, and why an org might chooose to use it.
-    Engin-ex, engines are often associated with speed so it would help you remember what it can do
+## Describe, as if to a non-technical friend how to actually pronounce “NGINX”, and why an org might choose to use it.
+    Engin-ex, engines are often associated with speed, so it would help you remember what they can do. 
+    NGINX keeps evolving and ensures you’ll stay at the cutting edge of web performance.
 Videos
 
     [Network Architectures](https://www.professormesser.com/network-plus/n10-008/n10-008-video/network-architectures-n10-008/)
