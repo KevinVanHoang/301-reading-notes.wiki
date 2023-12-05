@@ -8,21 +8,19 @@ Reading
 [What is NGINX?](https://www.nginx.com/resources/glossary/nginx/)
 
 ## What are some common use cases for NGINX?
-    Web Server: NGINX serves as a high-performance web server, handling static content efficiently and offloading dynamic content to application servers.
+    Web Server: NGINX serves as a high-performance web server, handling static content efficiently and
+                offloading dynamic content to application servers.
     Reverse Proxy: It acts as a reverse proxy, distributing client requests among multiple servers,
-    enhancing load balancing and improving overall system performance.
-    Load Balancing:
+                   enhancing load balancing and improving overall system performance.
+    Load Balancing: NGINX distributes incoming network traffic across multiple servers, ensuring optimal
+                    resource utilization and preventing overload on a single server.
+    SSL/TLS Termination: NGINX can handle SSL/TLS termination, offloading the encryption/decryption process
+                         from application servers and enhancing security.
+    Caching: It provides caching capabilities, reducing the load on backend servers by serving cached
+             content and improving response times.
+    API Gateway: NGINX is an API gateway that manages and secures API traffic between clients and
+                 backend services.
 
-NGINX distributes incoming network traffic across multiple servers, ensuring optimal resource utilization and preventing overload on a single server.
-Links to an external site.D. SSL/TLS Termination:
-
-NGINX can handle SSL/TLS termination, offloading the encryption/decryption process from application servers and enhancing security.
-Links to an external site.E. Caching:
-
-It provides caching capabilities, reducing the load on backend servers by serving cached content and improving response times.
-Links to an external site.F. API Gateway:
-
-NGINX is used as an API gateway, managing and securing API traffic between clients and backend services.
 ## How does NGINX handle tasks that could slow down the web server?
 
 ## Describe, as if to a non-technical friend how to actually pronounce “NGINX”, and why an org might chooose to use it.
