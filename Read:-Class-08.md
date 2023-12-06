@@ -3,25 +3,52 @@
 [Computer Network - AAA (Authentication, Authorization and Accounting)](https://www.geeksforgeeks.org/computer-network-aaa-authentication-authorization-and-accounting/)
 
 ## Explain each of the three A’s as you would to a non-technical family member. Use an analogy or a story.
-    Authentication: The process by which it can be identified that the user, that wants access, is valid. 
-                    So, I would tell a family member that authentication is like going to the bank. To 
-                    access your bank account, you need to know the PIN of your debit card. If you do not 
-                    You may not access your account that way if you have the correct PIN.  
-    Authorization: It provides capabilities to enforce policies on network resources after the user has 
-                   gained access through authentication. I would explain it to my 
-                   friends as, just like the bank example, once you access your account after 
-                   verifying who you are, the bank will only give you access to your accounts. You 
-                   will not have access to other people's bank accounts because you are not authorized  
-    Accounting: It provides a means of monitoring and capturing the events done by the user while accessing 
-                the network resources. I would tell my friends that accounting means your actions 
-                are recorded. So if you take money out today and deposit money another day, all that is 
-                recorded in the bank records. 
+    Authentication (Who are you?): Think of authentication like a secret handshake. When you want to enter 
+                                   a special club, you must show that you know the unique, secret handshake 
+                                   only members know. In the computer world, it's like entering a password 
+                                   or using a fingerprint to prove you're the right person.
+
+    Authorization (What can you do?): Once you're inside the club, there are different areas you can 
+                                      access. Authorization is like having a membership card that says 
+                                      which rooms you're allowed to enter. For example, some members might 
+                                      have access to the swimming pool, while others can only go to the 
+                                      library.
+
+    Accounting (What did you do?): Imagine the club wants to keep track of what everyone does inside. 
+                                   Accounting is like having a record of the activities – how long you 
+                                   stayed, what rooms you visited, and what you did there. It's a way to 
+                                   make sure everyone is using the club's facilities appropriately.
 
 ## What should the administrator do if the ACS server fails to authenticate a user during AAA implementation?
+    If the ACS server fails to authenticate a user, the administrator should have a backup plan. In the 
+    method list (a set of instructions for AAA), the administrator should specify that if the ACS server 
+    fails, the device should use its own local database for authentication. It's like having a spare key to 
+    your house in case the main/primary key doesn't work.
 
 ## What is the role of the NAS in the AAA implementation using an ACS server? Use a diagram.
+    The Network Access Server (NAS) acts as the gatekeeper between users and the network resources. In the 
+    AAA implementation using an ACS server, the NAS is responsible for handling user authentication 
+    requests and interacting with the ACS server to determine whether a user should be granted access.
+
++-------------------+           +-------------------+
+|                   |           |                   |
+|   User Device    | --------- |   Network Access  |
+|                   |    |      |       Server      |
++-------------------+    |      |                   |
+                         |      +-------------------+
+                         |
+                         |
+                         |
+                         V
+               +-------------------+
+               |                   |
+               |  ACS Server       |
+               |                   |
+               +-------------------+
+
 
 [RADIUS Concepts](https://archive.is/27Y19)
+    The user device connects to the Network Access Server (NAS), which then forwards the authentication request to the ACS server. The ACS server decides whether to allow or deny access based on the provided credentials. If access is granted, the NAS permits the user to connect to the network resources. The NAS plays a crucial role in facilitating communication between the user and the ACS server during the AAA process. The user device connects to the Network Access Server (NAS), which then forwards the authentication request to the ACS server. The ACS server decides whether to allow or deny access based on the provided credentials. If access is granted, the NAS permits the user to connect to the network resources. The NAS plays a crucial role in facilitating communication between the user and the ACS server during the AAA process.
 
 ## What are the benefits of using RADIUS for authentication and authorization?
 
