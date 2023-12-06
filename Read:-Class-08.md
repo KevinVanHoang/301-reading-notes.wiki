@@ -30,32 +30,63 @@
     AAA implementation using an ACS server, the NAS is responsible for handling user authentication 
     requests and interacting with the ACS server to determine whether a user should be granted access.
 
-+-------------------+           +-------------------+
-|                   |           |                   |
-|   User Device    | --------- |   Network Access  |
-|                   |    |      |       Server      |
-+-------------------+    |      |                   |
-                         |      +-------------------+
-                         |
-                         |
-                         |
-                         V
-               +-------------------+
-               |                   |
-               |  ACS Server       |
-               |                   |
-               +-------------------+
+    +-------------------+           +-------------------+
+    |                   |           |                   |
+    |   User Device     | --------- |   Network Access  |
+    |                   |    |      |       Server      |
+    +-------------------+    |      |                   |
+                             |      +-------------------+
+                             |
+                             |
+                             |
+                             V
+                   +-------------------+
+                   |                   |
+                   |  ACS Server       |
+                   |                   |
+                   +-------------------+
 
 
 [RADIUS Concepts](https://archive.is/27Y19)
-    The user device connects to the Network Access Server (NAS), which then forwards the authentication request to the ACS server. The ACS server decides whether to allow or deny access based on the provided credentials. If access is granted, the NAS permits the user to connect to the network resources. The NAS plays a crucial role in facilitating communication between the user and the ACS server during the AAA process. The user device connects to the Network Access Server (NAS), which then forwards the authentication request to the ACS server. The ACS server decides whether to allow or deny access based on the provided credentials. If access is granted, the NAS permits the user to connect to the network resources. The NAS plays a crucial role in facilitating communication between the user and the ACS server during the AAA process.
+    The user device connects to the Network Access Server (NAS), which then forwards the authentication request to the ACS server. The ACS server 
+    decides whether to allow or deny access based on the provided credentials. If access is granted, the NAS permits the user to connect to the 
+    network resources. The NAS plays a crucial role in facilitating communication between the user and the ACS server during the AAA process. The 
+    user device connects to the Network Access Server (NAS), which then forwards the authentication request to the ACS server. The ACS server
+    decides whether to allow or deny access based on the provided credentials. If access is granted, the NAS permits the user to connect to the 
+    network resources. The NAS plays a crucial role in facilitating communication between the user and the ACS server during the AAA process.
 
 ## What are the benefits of using RADIUS for authentication and authorization?
+    Centralized Management: RADIUS allows for centralized management of user profiles in a database shared among remote access servers. This 
+                            It provides better security by applying policies at a single network point and makes tracking usage and maintaining 
+                            statistics easier.
+
+    Flexibility Across Networks: Originally designed for dial-in users, RADIUS is now widely used for various remote access scenarios, including 
+                                 wireless and Ethernet networks. It offers flexibility in supporting different types of network access.
+
+    Industry Standard: RADIUS is a widely adopted industry standard, ensuring compatibility and interoperability among different networking 
+                       products. It provides a standardized way for network access servers and authentication servers to communicate.
+
+    Scalability: RADIUS supports large numbers of users, making it suitable for scenarios where many users need remote access to networks, such as 
+                 in corporate environments or internet service providers (ISPs).
+
+    Secure Authentication Methods: RADIUS supports secure authentication methods like Challenge Handshake Authentication Protocol (CHAP), enhancing 
+                                   the overall security of the authentication process.
 
 ## What is RADIUS and what does it stand for?
-
+    RADIUS stands for Remote Authentication Dial-In User Service. It is a client-server protocol and software that facilitates communication 
+    between remote access servers and a central server. The primary purpose of RADIUS is to authenticate dial-in users and authorize their access 
+    to a network or service.
 ## Research: What encryption algorithms does RADIUS use?
+        RADIUS itself does not specify the use of specific encryption algorithms for securing the authentication process. Instead, the choice of 
+        encryption depends on the specific authentication method being employed. In the case of RADIUS, two common authentication protocols are 
+        mentioned:
 
+        Password Authentication Protocol (PAP): This method involves sending the user's ID and password in a clear, unencrypted form to the RADIUS 
+    server. It does not provide encryption for the authentication exchange.
+
+        Challenge Handshake Authentication Protocol (CHAP): CHAP is considered more secure than PAP because it involves a three-way handshake and relies on an encrypted shared secret between the client and server. The encryption used in CHAP enhances the security of the authentication process.
+
+    It's important to note that while RADIUS itself may not mandate specific encryption algorithms, the security of the authentication process depends on the methods chosen, and modern implementations often use strong encryption techniques to ensure the confidentiality and integrity of user credentials.
 Videos
 
     [Authentication Methods](https://www.professormesser.com/network-plus/n10-008/n10-008-video/authentication-methods-n10-008/)
