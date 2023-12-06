@@ -77,16 +77,20 @@
     between remote access servers and a central server. The primary purpose of RADIUS is to authenticate dial-in users and authorize their access 
     to a network or service.
 ## Research: What encryption algorithms does RADIUS use?
-        RADIUS itself does not specify the use of specific encryption algorithms for securing the authentication process. Instead, the choice of 
-        encryption depends on the specific authentication method being employed. In the case of RADIUS, two common authentication protocols are 
-        mentioned:
+    RADIUS itself does not specify the use of specific encryption algorithms for securing the authentication process. Instead, the choice of 
+    encryption depends on the specific authentication method being employed. In the case of RADIUS, two common authentication protocols are 
+    mentioned:
 
-        Password Authentication Protocol (PAP): This method involves sending the user's ID and password in a clear, unencrypted form to the RADIUS 
+    Password Authentication Protocol (PAP): This method involves sending the user's ID and password in a clear, unencrypted form to the RADIUS 
     server. It does not provide encryption for the authentication exchange.
 
-        Challenge Handshake Authentication Protocol (CHAP): CHAP is considered more secure than PAP because it involves a three-way handshake and relies on an encrypted shared secret between the client and server. The encryption used in CHAP enhances the security of the authentication process.
+    Challenge Handshake Authentication Protocol (CHAP): CHAP is considered more secure than PAP because it involves a three-way handshake and 
+    relies on an encrypted shared secret between the client and server. The encryption used in CHAP enhances the security of the authentication 
+    process.
 
-    It's important to note that while RADIUS itself may not mandate specific encryption algorithms, the security of the authentication process depends on the methods chosen, and modern implementations often use strong encryption techniques to ensure the confidentiality and integrity of user credentials.
+    It's important to note that while RADIUS itself may not mandate specific encryption algorithms, the security of the authentication process 
+    depends on the methods chosen, and modern implementations often use strong encryption techniques to ensure the confidentiality and integrity of 
+    user credentials.
 Videos
 
     [Authentication Methods](https://www.professormesser.com/network-plus/n10-008/n10-008-video/authentication-methods-n10-008/)
