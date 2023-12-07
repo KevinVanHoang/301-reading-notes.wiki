@@ -1,13 +1,16 @@
-Readings: Traffic Mirroring
+# Readings: Traffic Mirroring
 
-Below you will find reading material and additional resources that support today’s topic and the upcoming lecture.
 
-Review the Submission Instructions for guidance on completing and submitting this assignment.
-Reading
 
 [How to capture network traffic? SPAN vs TAP](https://accedian.com/blog/capture-network-traffic-span-vs-tap/)
 
-    What are the differences between SPAN and TAP?
+## What are the differences between SPAN and TAP?
+
+    Method: Copies packets from selected source ports to a destination port for analysis.
+    Configuration: Inexpensive, flexible, and remotely configurable.
+    Commonly Used For: Capturing intra-switch traffic, monitoring several ports simultaneously.
+    Advantages: Low cost, remote configuration, suitable for capturing intra-switch traffic.
+    Drawbacks: CPU resource consumption, risk of packet loss, potential impact on switch performance.
     What types of network devices can support network traffic mirroring?
     How can network traffic mirroring be used for network security?
     Are there any legal or ethical considerations when using network traffic mirroring?
