@@ -35,7 +35,16 @@ Readings: Domain Controller
 
 ## In what other ways can you think of that domains could be used beyond what was presented in the reading?
     Domains can be utilized in various ways:
-    
+    Centralized File Sharing: Domains facilitate centralized file sharing, allowing users to access shared files and 
+                              folders stored on network servers.
+    Email and Collaboration: Integration with domain-based email servers and collaboration platforms for seamless 
+                             communication and document sharing.
+    Print Management: Centralized control over network printers, allowing administrators to manage and configure printers 
+                      across the domain.
+    Remote Desktop Services: Domains can be used to implement Remote Desktop Services (RDS), providing users with remote 
+                             access to applications and desktops.
+    Authentication for Web Services: Domains can extend their authentication services for web applications, ensuring a 
+                                     single sign-on experience for users.
 Skim
 
     [Top 10 Dangerous DNS Attacks Types and The Prevention Measures](https://cybersecuritynews.com/dns-attacks/)
