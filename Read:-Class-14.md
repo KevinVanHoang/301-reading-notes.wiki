@@ -1,4 +1,4 @@
-Readings: Group Policy
+# Readings: Group Policy
 
 [What is Group Policy and What Role Does It Play in Data Security](https://www.lepide.com/blog/what-is-group-policy-gpo-and-what-role-does-it-play-in-data-security/)
 
@@ -31,6 +31,21 @@ Readings: Group Policy
         and protected against the latest security threats.
 
 ## How can the acronym “LSDOU” help you figure out which policies are in effect?
+The acronym "LSDOU" represents the order in which Group Policy Objects (GPOs) are processed. It stands for Local, Site, Domain, and Organizational Unit. Understanding the LSDOU order is crucial for determining the hierarchy of GPOs and which policies take precedence:
+
+    Local Policies:
+        Applied first, these are settings on the local computer.
+
+    Site Policies:
+        Applied at the site level in Active Directory.
+
+    Domain Policies:
+        Applied at the domain level in Active Directory.
+
+    Organizational Unit Policies:
+        Applied at the organizational unit (OU) level, allowing for more granular control.
+
+If there are conflicting policies, the last applied policies win out. Knowing the LSDOU order helps administrators comprehend the sequence in which GPOs are applied, ensuring effective management and control over the network environment.
 
 Videos
 
