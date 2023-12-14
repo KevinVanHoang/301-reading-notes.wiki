@@ -11,6 +11,19 @@ Review the data: [Employee breakdown of key technology companies](https://inform
 
 Ask the question: [Why diversity matters to your tech company](https://www.usatoday.com/story/tech/columnist/2015/07/21/why-diversity-matters-your-tech-company/30419871/)
 
-    When are diversity efforts most successful?
-    Why do diverse companies perform better?
-    Give an example of how a diverse company can serve a diverse user base or vise-versa.
+## When are diversity efforts most successful?
+    Diversity efforts are most successful when they are driven by a commitment from company leaders. Meaningful commitment from leadership is crucial 
+    to the effectiveness of diversity initiatives.
+
+## Why do diverse companies perform better?
+    Diverse companies perform better because diverse teams are considered smarter and more creative. Research across fields like organizational 
+    science, psychology, and education suggests that diverse groups bring different perspectives, leading to faster and better problem-solving. There 
+    is a strong correlation between diverse organizations and positive financial outcomes, with studies indicating that gender and racial diversity in 
+    top management contribute to increased firm value and better financial performance.
+
+## Give an example of how a diverse company can serve a diverse user base or vise-versa.
+    When the employees of an organization better represent their users and desired users, they can build more effectively for those groups. An example 
+    mentioned in the reading is when YouTube's predominantly right-handed developer team built an iOS app without considering left-handed users, 
+    resulting in 5% to 10% of videos being uploaded upside down. Tracy Chou of Pinterest emphasized that having a diverse team improves the quality 
+    and impact of products, reflecting the diversity of the user base in terms of demography, culture, life experiences, and interests. The idea is 
+    that a diverse company can better understand and cater to the diverse needs and preferences of its user base.
